@@ -1,4 +1,4 @@
-# Status, Issues, and Discussions
+# Status-Issues-and-Discussions
 
 The main IT 140 repository is the central place to check course-wide technical status and to find shared GitHub support channels.
 

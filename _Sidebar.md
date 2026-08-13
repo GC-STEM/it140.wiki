@@ -4,7 +4,7 @@
 - [[Course IDE and Tools]]
 - [[Course Repositories]]
 - [[Course Automation]]
-- [[Status, Issues, and Discussions]]
+- [[Status-Issues-and-Discussions]]
 
 ### Course Links
 

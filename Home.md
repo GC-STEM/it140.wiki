@@ -4,7 +4,7 @@ Welcome to the **IT 140 - Introduction to Scripting** main course wiki.
 
 The [`GC-STEM/it140`](https://github.com/GC-STEM/it140) repository is the central technical hub for the IT 140 course environment. It connects the course automation, development status, and GitHub repositories used for course activities.
 
-> **You normally do not clone this repository.**  
+> **You normally do not clone this repository.**
 > Follow your course instructions and clone only the assignment or project repositories identified for your activities. The course automation obtains the files it needs from this repository automatically.
 
 ## Where Should I Start?
@@ -46,7 +46,7 @@ Check the current status information in the main repository README:
 
 https://github.com/GC-STEM/it140
 
-Then see [[Status, Issues, and Discussions]] if you need to report a problem or ask a question.
+Then see [[Status-Issues-and-Discussions]] if you need to report a problem or ask a question.
 
 ## What Is in the Main Course Repository?
 
@@ -68,7 +68,7 @@ This wiki explains the parts of the IT 140 technical environment that apply thro
 - [[Course IDE and Tools]] — Learn what software makes up the IT 140 development environment.
 - [[Course Repositories]] — Understand the purpose of the main, setup, assignment, and project repositories.
 - [[Course Automation]] — Learn what Prepare, Install, Configure, Verify, and Update mean.
-- [[Status, Issues, and Discussions]] — Find current status information and choose the right place to report a problem or ask a question.
+- [[Status-Issues-and-Discussions]] — Find current status information and choose the right place to report a problem or ask a question.
 
 The wiki is **informational**. When a wiki page and an activity README provide different instructions, follow the current activity README and your course instructions.
 

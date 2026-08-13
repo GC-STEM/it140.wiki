@@ -135,11 +135,11 @@ These are common software-development concepts. The goal is to learn them gradua
 
 ## Where to Go Next
 
-- First-time course setup:  
+- First-time course setup:
   https://github.com/GC-STEM/it140-m1-setup-tasks
-- Main course status and activity links:  
+- Main course status and activity links:
   https://github.com/GC-STEM/it140
-- Course automation overview:  
+- Course automation overview:
   [[Course Automation]]
-- Questions or repository problems:  
-  [[Status, Issues, and Discussions]]
+- Questions or repository problems:
+  [[Status-Issues-and-Discussions]]
