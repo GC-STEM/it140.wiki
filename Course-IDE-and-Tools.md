@@ -68,6 +68,9 @@ Support status can change as platforms are tested and released. Check the main r
 
 https://github.com/GC-STEM/it140
 
+> [!TIP]
+> Instructors and students who already have IDE experience may use another local development toolset after configuring the CVD as their reference and backup environment. See [Alternative Local Development Tools](Alternative-Local-Development-Tools) for the required capabilities and support expectations.
+
 For compatibility checks and installation instructions, always use the Setup Tasks repository rather than the automation folders directly.
 
 ## Course-Managed Files and Your Work
