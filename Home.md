@@ -5,7 +5,7 @@ Welcome to the **IT 140 - Introduction to Scripting** main course wiki.
 The [`GC-STEM/it140`](https://github.com/GC-STEM/it140) repository is the central technical hub for the IT 140 course environment. It connects the course automation, development status, and GitHub repositories used for course activities.
 
 > **You normally do not clone this repository.**
-> Follow your course instructions and clone only the assignment or project repositories identified for your activities. The course automation obtains the files it needs from this repository automatically.
+> Follow the README for the assignment or project you are completing. That README tells you how to create or open your personal GitHub repository and its local clone. The course automation obtains the files it needs from the central repository automatically.
 
 ## Where Should I Start?
 
@@ -28,9 +28,13 @@ https://github.com/GC-STEM/it140-m1-setup-tasks/wiki
 
 ### I am working on an assignment or project
 
-Follow the instructions in your IT 140 course in Brightspace. Those instructions will identify the GitHub repository you should use.
+Follow the instructions in your IT 140 course in Brightspace. Those instructions identify the public course repository for the activity.
 
-See [[Course Repositories]] to learn how the different IT 140 repositories fit together.
+Then begin with that repository's top-level `README.md`. The README provides the current workflow for creating or opening your **personal private repository** and working in its local clone.
+
+Do not use GitHub's **Fork** or **Use this template** buttons for IT 140 assignment or project repositories unless a current course instruction specifically tells you to do so.
+
+See [[Course Repositories]] to learn how the different IT 140 repositories and repository copies fit together.
 
 ### I want to understand the course software
 
@@ -66,9 +70,10 @@ Some folders are intended for course developers, faculty, testers, or technical 
 This wiki explains the parts of the IT 140 technical environment that apply throughout the course.
 
 - [[Course IDE and Tools]] — Learn what software makes up the IT 140 development environment.
-- [[Course Repositories]] — Understand the purpose of the main, setup, assignment, and project repositories.
+- [[Course Repositories]] — Understand the public course repositories, personal repositories, and local clones used for assignments and projects.
 - [[Course Automation]] — Learn what Prepare, Install, Configure, Verify, and Update mean.
-- [[Status-Issues-and-Discussions]] — Find current status information and choose the right place to report a problem or ask a question.
+- [[Course Status]] — Find the authoritative live status location without duplicating the status table in the wiki.
+- [[Status-Issues-and-Discussions]] — Choose the right place to report a problem or ask a question.
 
 The wiki is **informational**. When a wiki page and an activity README provide different instructions, follow the current activity README and your course instructions.
 
@@ -105,8 +110,9 @@ Keeping these purposes separate helps prevent the same setup instructions from b
 When you open an IT 140 repository for the first time:
 
 1. Start with its top-level `README.md`.
-2. Follow links from the README to the activity or folder you need.
-3. Use the instructions for the current course activity.
-4. Do not edit course-managed scripts or configuration files unless an activity specifically tells you to do so.
+2. Follow the README's current repository workflow instead of using GitHub's Fork or Use this template buttons.
+3. Follow links from the README to the activity or folder you need.
+4. Use the instructions for the current course activity.
+5. Do not edit course-managed scripts, configuration, reference files, or tests unless an activity specifically tells you to do so.
 
 You will become more familiar with repositories, Markdown, Git, and GitHub as you use them throughout IT 140.

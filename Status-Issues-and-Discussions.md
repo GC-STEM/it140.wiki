@@ -1,169 +1,109 @@
-# Status-Issues-and-Discussions
+# Status, Issues, and Discussions
 
-The main IT 140 repository is the central place to check course-wide technical status and to find shared GitHub support channels.
+IT 140 uses different locations for live status, technical problem reports, repository questions, and grading questions.
 
-## Check Current Status First
+Choosing the right location helps the right people see the problem and avoids exposing private or graded information.
 
-The main repository README contains the current status of:
+## Current Course and Repository Status
 
-- Course automation by platform
-- Course activity repositories
-- Known availability information
+The authoritative live status table is in the main IT 140 repository README:
 
-Check it before assuming that a missing repository or unavailable feature is a problem:
+https://github.com/GC-STEM/it140#course-task-repositories
 
-https://github.com/GC-STEM/it140
+The wiki does not maintain a second copy of that table.
 
-The wiki does not repeat the full status tables because status can change during course development and maintenance.
+See [[Course Status]] for a short explanation of this policy.
 
-## Understanding Status Labels
+## Module One Setup or Course IDE Problem
 
-The main README may show two kinds of status.
-
-### Development Status
-
-Development status describes where an artifact is in its development lifecycle, such as:
-
-- Planned
-- Requirements
-- Design
-- Construction
-- Alpha Testing
-- Beta Testing
-- Ready for Pilot
-- Maintenance
-- Archived
-
-A development status tells you how mature an artifact is. It does not always mean the artifact is currently available to students.
-
-### Operational Status
-
-Operational status describes current availability, such as:
-
-- 🟢 **Live** — currently available
-- 🟡 **Known Issue** — available or partially available with a known problem
-- 🔴 **Unavailable** — not currently available
-
-Use the current README rather than memorizing a status you saw earlier in the term.
-
-## GitHub Issues
-
-An **Issue** is used to report a specific problem, defect, or requested improvement that can be tracked.
-
-### Use the main `it140` Issues area for:
-
-- Course-wide automation problems
-- Problems with the main course repository
-- Incorrect course-wide status information
-- Problems affecting shared course automation or technical resources
-
-Main course Issues:
-
-https://github.com/GC-STEM/it140/issues
-
-### Use the Setup Tasks Issues area for:
-
-- Module One setup instruction problems
-- Platform-specific first-time setup problems
-- Errors in the Windows, macOS, Linux, or CVD setup workflow
-- Setup documentation improvements
-
-Setup Tasks Issues:
-
-https://github.com/GC-STEM/it140-m1-setup-tasks/issues
-
-For detailed setup troubleshooting guidance, see the Setup Tasks wiki:
+For first-time setup, platform setup, lifecycle scripts, or course IDE configuration, start with:
 
 https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
 
-## GitHub Discussions
+Examples include:
 
-A **Discussion** is better for a question or conversation that may be useful to other students and faculty.
+- CVD setup or Update failures
+- Local Windows, macOS, or Linux setup problems
+- Missing course IDE tools after setup
+- Verification failures
+- Setup log or lifecycle-script questions
+
+## Assignment or Project Repository Technical Problem
+
+If a problem is specific to one assignment/project repository, report it in that repository's **Issues** area.
+
+Examples include:
+
+- Broken README link
+- Missing starter or reference file
+- Incorrect path in an activity instruction
+- Provided test or GitHub Actions problem
+- Repository command that fails in a supported environment
+
+Activity repositories:
+
+- Module Two: https://github.com/GC-STEM/it140-m2-assignment/issues
+- Module Three: https://github.com/GC-STEM/it140-m3-assignment/issues
+- Module Four: https://github.com/GC-STEM/it140-m4-assignment/issues
+- Projects: https://github.com/GC-STEM/it140-projects/issues
+
+Before creating an Issue, search for an existing report of the same problem.
+
+## Course-Wide Technical Problem
+
+Use the main IT 140 Issues area for a problem that affects the central course repository, course-wide automation, shared configuration, or course-wide technical documentation:
+
+https://github.com/GC-STEM/it140/issues
+
+## Repository Usage Question
+
+Use a repository's **Discussions** area for questions about how to use that repository when the question does not require posting a completed graded solution.
 
 Main course Discussions:
 
 https://github.com/GC-STEM/it140/discussions
 
-Examples include:
+Assignment/project repositories also provide their own Discussions areas.
 
-- Asking whether others have seen the same behavior
-- Clarifying how a shared course tool works
-- Discussing a workaround
-- Sharing a solution to a technical problem
-- Asking a question that may benefit students in more than one course section
+## Assignment Requirements, Submission, or Grading
 
-Your Brightspace section may also have a **General Questions** discussion. Follow your instructor's guidance about which discussion space to use.
+GitHub is not the grading system.
 
-## Issue or Discussion?
+Questions about these topics belong with your instructor through the course-approved D2L Brightspace channel:
 
-A useful rule is:
-
-| Situation | Better Place |
-| --- | --- |
-| Something is broken and needs to be tracked | Issue |
-| Documentation contains an error or omission | Issue |
-| You have a specific improvement request | Issue |
-| You have a question | Discussion |
-| You want to compare experiences or possible solutions | Discussion |
-| You solved a problem that may help others | Discussion |
-| The problem is with SNHU account access or another university system | SNHU support channel |
-
-When you are unsure, a Discussion is often a good place to start. Faculty can identify whether the problem should also become a tracked Issue.
-
-## Before Reporting a Problem
-
-Check for an existing answer first:
-
-1. Read the current repository README.
-2. Search GitHub Issues.
-3. Search GitHub Discussions.
-4. Search your course section's General Questions discussion.
-5. Compare the problem with the final summary and log from any course script you ran.
-
-If you create a new report, include enough information for someone else to reproduce or understand the problem.
-
-Useful information includes:
-
-- Your environment or operating system
-- The course activity
-- The script or tool involved
-- What you were trying to do
-- What you expected
-- What happened instead
-- The exact error message
-- What you already tried
-- The relevant log or screenshot, when appropriate
+- Guidelines or rubric interpretation
+- What must be submitted
+- Grades or instructor feedback
+- Deadlines or late work
+- Resubmissions
+- Accommodations
+- Academic-policy questions
 
 ## Protect Private and Graded Information
 
-Before posting publicly, review your text, screenshots, and logs.
+Do not post publicly:
 
-Do not post:
-
-- Passwords
-- Authentication codes
-- Access tokens
-- Recovery codes
+- Passwords or authentication codes
+- GitHub tokens or recovery codes
 - Student identification numbers
 - Private contact information
 - Other credentials or secrets
 - Complete solutions to graded assignments
 
-If a log or screenshot contains private information, remove or hide that information before sharing it.
+Review screenshots and terminal output before posting them. They can contain information outside the area you intended to share.
 
-## Problems with SNHU Systems
+## What to Include in a Technical Report
 
-Problems involving systems such as university account access, Brightspace, or access to a university-provided service may require the SNHU IT Service Desk rather than a GitHub Issue.
+When possible, include:
 
-Use the support instructions in your IT 140 course or the Setup Tasks support page to choose the appropriate channel.
+- Repository and activity
+- CVD or local operating system
+- README section or step
+- File path or command involved
+- What you expected
+- What actually happened
+- Exact error message
+- Troubleshooting already attempted
+- A safe screenshot when useful
 
-## After a Problem Is Solved
-
-If you asked a public question and found the solution, consider posting what worked.
-
-A short follow-up helps:
-
-- Classmates with the same problem
-- Instructors recognize repeat problems
-- Course maintainers improve documentation or automation
-- Future students find a confirmed solution
+Specific, reproducible information makes technical problems much easier to diagnose.
