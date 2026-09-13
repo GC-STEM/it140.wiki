@@ -30,9 +30,9 @@ This repository contains first-time setup instructions for GitHub and the course
 
 Modules Two, Three, and Four each have a public course repository:
 
-- `GC-STEM/it140-m2-assignment`
-- `GC-STEM/it140-m3-assignment`
-- `GC-STEM/it140-m4-assignment`
+* `GC-STEM/it140-m2-assignment`
+* `GC-STEM/it140-m3-assignment`
+* `GC-STEM/it140-m4-assignment`
 
 These public repositories provide starter files, reference material, workflow instructions, and automated checks.
 
@@ -40,7 +40,7 @@ These public repositories provide starter files, reference material, workflow in
 
 Modules Five through Seven use one public course repository:
 
-- `GC-STEM/it140-projects`
+* `GC-STEM/it140-projects`
 
 You create one personal Projects repository in Module Five and continue using that same personal repository through Modules Six and Seven.
 
@@ -92,9 +92,9 @@ For each Module Two, Three, or Four assignment, create the personal repository o
 
 When you return later:
 
-- Open the existing local clone if it is already on that device.
-- If your personal GitHub repository exists but the current device does not have a local clone, clone **your existing personal repository**.
-- Do not create another repository from the public course template simply because you changed devices.
+* Open the existing local clone if it is already on that device.
+* If your personal GitHub repository exists but the current device does not have a local clone, clone **your existing personal repository**.
+* Do not create another repository from the public course template simply because you changed devices.
 
 For Projects, the same `it140-projects` personal repository continues across Modules Five, Six, and Seven.
 
@@ -129,10 +129,10 @@ Assignment and project repositories may run **IT 140 Checks** in GitHub Actions 
 
 These checks can provide formative feedback about such things as:
 
-- Python syntax or provided acceptance tests
-- Whether expected student-editable files have changed
-- Basic repository structure
-- Course-managed file integrity
+* Python syntax or provided acceptance tests
+* Whether expected student-editable files have changed
+* Basic repository structure
+* Course-managed file integrity
 
 The exact checks differ by activity.
 
@@ -154,11 +154,11 @@ If Brightspace references a repository that is not yet available, check the main
 
 Most IT 140 repositories contain one or more `README.md` files. A README usually explains:
 
-- What the repository or folder is for
-- What files it contains
-- What you need to do
-- What order to complete steps in
-- Where to go next
+* What the repository or folder is for
+* What files it contains
+* What you need to do
+* What order to complete steps in
+* Where to go next
 
 The `.md` extension means the file uses **Markdown**, a plain-text format commonly used for software documentation.
 
@@ -170,12 +170,12 @@ Repositories often contain files that support development, automation, testing, 
 
 For example, you may see:
 
-- Hidden folders beginning with `.`
-- Configuration files
-- Automated test files
-- Development documentation
-- Scripts
-- Repository metadata
+* Hidden folders beginning with `.`
+* Configuration files
+* Automated test files
+* Development documentation
+* Scripts
+* Repository metadata
 
 Do not assume every file is something you need to edit. Follow the activity README. If it does not tell you to change a file, leave the file unchanged unless the activity explicitly allows that change.
 
@@ -185,20 +185,20 @@ You do not need prior Git or GitHub experience to begin IT 140.
 
 During the course, you will gradually become more familiar with:
 
-- Repositories
-- README files
-- Markdown
-- Personal and remote repositories
-- Local clones
-- Commits and pushes
-- Version control
-- Project organization
+* Repositories
+* README files
+* Markdown
+* Personal and remote repositories
+* Local clones
+* Commits and pushes
+* Version control
+* Project organization
 
 These are common software-development concepts. The goal is to learn them gradually while using them to support your programming work.
 
 ## Where to Go Next
 
-- First-time course setup: https://github.com/GC-STEM/it140-m1-setup-tasks
-- Main course status and activity links: https://github.com/GC-STEM/it140
-- Course automation overview: [[Course Automation]]
-- Questions or repository problems: [[Status-Issues-and-Discussions]]
+* First-time course setup: https://github.com/GC-STEM/it140-m1-setup-tasks
+* Main course status and activity links: https://github.com/GC-STEM/it140
+* Course automation overview: [[Course Automation]]
+* Questions or repository problems: [[Status-Issues-and-Discussions]]

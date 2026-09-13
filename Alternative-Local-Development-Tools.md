@@ -8,9 +8,9 @@ This alternative is intended for **instructors and students who already have exp
 
 Before using alternative local tools, configure and verify the CVD. Keep it available as:
 
-- the standard reference for course instructions and demonstrations;
-- a known working environment for checking course files and reproducing problems; and
-- a backup when a local tool or computer is unavailable.
+* the standard reference for course instructions and demonstrations;
+* a known working environment for checking course files and reproducing problems; and
+* a backup when a local tool or computer is unavailable.
 
 After the CVD is ready, experienced users may use any local IDE, editor, extensions, or external applications they prefer, provided the complete toolset meets the requirements below.
 

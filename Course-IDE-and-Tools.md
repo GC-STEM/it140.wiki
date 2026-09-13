@@ -8,11 +8,11 @@ IDE usually means **integrated development environment**. In IT 140, the term is
 
 Students take IT 140 on different computers and operating systems. A standard course environment helps:
 
-- Course instructions work consistently
-- Examples and screenshots match what students see
-- Automated tests run with the expected software
-- Instructors and technical support reproduce problems
-- Students focus on programming instead of tool differences
+* Course instructions work consistently
+* Examples and screenshots match what students see
+* Automated tests run with the expected software
+* Instructors and technical support reproduce problems
+* Students focus on programming instead of tool differences
 
 The exact installation commands can differ by operating system, but supported environments are designed to provide the same core course capabilities.
 
@@ -74,9 +74,9 @@ The course automation also has platform-specific implementations for supported l
 
 Depending on the current course release, these may include:
 
-- Microsoft Windows
-- macOS on supported Apple hardware
-- Ubuntu Desktop Linux
+* Microsoft Windows
+* macOS on supported Apple hardware
+* Ubuntu Desktop Linux
 
 Support status can change as platforms are tested and released. Check the main repository README for the current status:
 
@@ -88,10 +88,10 @@ For compatibility checks and installation instructions, always use the Setup Tas
 
 The automation package contains course-managed files such as:
 
-- Platform scripts
-- The controlled course manifest
-- The manifest schema
-- Managed settings and assets
+* Platform scripts
+* The controlled course manifest
+* The manifest schema
+* Managed settings and assets
 
 These files help supported environments reach the same expected configuration.
 
@@ -105,12 +105,12 @@ A **manifest** is a structured list of approved configuration information.
 
 The IT 140 automation uses a JSON manifest to identify items such as:
 
-- Required course capabilities
-- Approved software
-- Supported platforms
-- Software sources
-- Managed settings
-- Log locations
+* Required course capabilities
+* Approved software
+* Supported platforms
+* Software sources
+* Managed settings
+* Log locations
 
 Different operating systems may install the same capability in different ways. The shared manifest helps the platform scripts work toward the same course environment instead of maintaining unrelated software lists.
 
@@ -120,9 +120,9 @@ Students normally do not need to open or edit the manifest.
 
 This wiki page intentionally stays readable. The exact approved software, extension identifiers, version rules, and deployment profiles are maintained in the controlled course configuration:
 
-- Main course repository: https://github.com/GC-STEM/it140
-- Controlled manifest: https://github.com/GC-STEM/it140/blob/main/scripts/.manifest/it140_manifest.json
-- Repository extension recommendations: `.vscode/extensions.json` in the current course repositories
+* Main course repository: https://github.com/GC-STEM/it140
+* Controlled manifest: https://github.com/GC-STEM/it140/blob/main/scripts/.manifest/it140_manifest.json
+* Repository extension recommendations: `.vscode/extensions.json` in the current course repositories
 
 ## Can I Use Different Software?
 
@@ -130,12 +130,12 @@ The course materials are designed and supported using the approved course IDE.
 
 Other tools may be capable of writing Python programs, but using a different software stack can create differences in:
 
-- Python versions
-- File formats
-- Testing behavior
-- Editor features
-- Course instructions
-- Technical support
+* Python versions
+* File formats
+* Testing behavior
+* Editor features
+* Course instructions
+* Technical support
 
 If you choose tools outside the supported environment, your instructor or technical support may not be able to reproduce or support problems caused by those differences.
 

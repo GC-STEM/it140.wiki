@@ -17,10 +17,10 @@ https://github.com/GC-STEM/it140-m1-setup-tasks
 
 That repository contains the current step-by-step instructions for:
 
-- Setting up your GitHub account
-- Configuring the Codio Virtual Desktop (CVD)
-- Setting up the course IDE on a supported local computer
-- Troubleshooting initial setup problems
+* Setting up your GitHub account
+* Configuring the Codio Virtual Desktop (CVD)
+* Setting up the course IDE on a supported local computer
+* Troubleshooting initial setup problems
 
 Its wiki can help you choose a setup path:
 
@@ -56,12 +56,12 @@ Then see [[Status-Issues-and-Discussions]] if you need to report a problem or as
 
 The main repository contains course-wide technical resources such as:
 
-- Course automation scripts
-- Shared configuration used by those scripts
-- Course IDE status information
-- Links to assignment and project repositories
-- Course-wide technical documents
-- Development and support resources
+* Course automation scripts
+* Shared configuration used by those scripts
+* Course IDE status information
+* Links to assignment and project repositories
+* Course-wide technical documents
+* Development and support resources
 
 Some folders are intended for course developers, faculty, testers, or technical support. You do not need to understand every file in this repository to succeed in IT 140.
 
@@ -69,11 +69,11 @@ Some folders are intended for course developers, faculty, testers, or technical 
 
 This wiki explains the parts of the IT 140 technical environment that apply throughout the course.
 
-- [[Course IDE and Tools]] — Learn what software makes up the IT 140 development environment.
-- [[Course Repositories]] — Understand the public course repositories, personal repositories, and local clones used for assignments and projects.
-- [[Course Automation]] — Learn what Prepare, Install, Configure, Verify, and Update mean.
-- [[Course Status]] — Find the authoritative live status location without duplicating the status table in the wiki.
-- [[Status-Issues-and-Discussions]] — Choose the right place to report a problem or ask a question.
+* [[Course IDE and Tools]] — Learn what software makes up the IT 140 development environment.
+* [[Course Repositories]] — Understand the public course repositories, personal repositories, and local clones used for assignments and projects.
+* [[Course Automation]] — Learn what Prepare, Install, Configure, Verify, and Update mean.
+* [[Course Status]] — Find the authoritative live status location without duplicating the status table in the wiki.
+* [[Status-Issues-and-Discussions]] — Choose the right place to report a problem or ask a question.
 
 The wiki is **informational**. When a wiki page and an activity README provide different instructions, follow the current activity README and your course instructions.
 
@@ -85,11 +85,11 @@ The wiki is **informational**. When a wiki page and an activity README provide d
 
 Use it for:
 
-- First-time setup
-- GitHub account setup
-- CVD setup
-- Local Windows, macOS, or Linux setup
-- Platform-specific setup troubleshooting
+* First-time setup
+* GitHub account setup
+* CVD setup
+* Local Windows, macOS, or Linux setup
+* Platform-specific setup troubleshooting
 
 ### Main Course Repository
 
@@ -97,11 +97,11 @@ Use it for:
 
 Use it for:
 
-- Course-wide technical information
-- Course automation information
-- Current development and operational status
-- Links to activity repositories
-- Course-wide GitHub Issues and Discussions
+* Course-wide technical information
+* Course automation information
+* Current development and operational status
+* Links to activity repositories
+* Course-wide GitHub Issues and Discussions
 
 Keeping these purposes separate helps prevent the same setup instructions from being maintained in two places.
 

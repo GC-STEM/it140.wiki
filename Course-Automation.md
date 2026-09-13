@@ -26,12 +26,12 @@ Windows, macOS, Linux, and the CVD do not install and configure software in exac
 
 They can differ in:
 
-- Command-line shells
-- Package managers
-- File paths
-- Permissions
-- Desktop environments
-- Software installation methods
+* Command-line shells
+* Package managers
+* File paths
+* Permissions
+* Desktop environments
+* Software installation methods
 
 The platform-specific scripts handle those differences while working toward the same course capabilities.
 
@@ -71,12 +71,12 @@ Install is not intended to perform a major operating-system release upgrade.
 
 It may configure items such as:
 
-- Course folders
-- VS Code settings
-- VS Code extensions
-- Shortcuts
-- Approved account integrations
-- Other course-managed user settings
+* Course folders
+* VS Code settings
+* VS Code extensions
+* Shortcuts
+* Approved account integrations
+* Other course-managed user settings
 
 System-wide software installation and user configuration are kept as separate lifecycle stages so each stage has a clearer purpose.
 
@@ -86,10 +86,10 @@ System-wide software installation and user configuration are kept as separate li
 
 It can report:
 
-- Passed checks
-- Warnings
-- Failures
-- A recommended next step
+* Passed checks
+* Warnings
+* Failures
+* A recommended next step
 
 Because Verify is designed to be read-only, it is useful for checking the current state of a course environment and for troubleshooting.
 
@@ -111,11 +111,11 @@ Prepare, Install, Configure, and Update are designed so they can be rerun when a
 
 The automation is also designed to protect:
 
-- Student programs
-- Assignment and project repositories
-- Git history
-- Optional tools outside the managed course environment
-- Unrelated user settings
+* Student programs
+* Assignment and project repositories
+* Git history
+* Optional tools outside the managed course environment
+* Unrelated user settings
 
 This does not mean you should run scripts randomly. Use them when directed by the course, a script's remediation message, or technical support.
 
@@ -125,8 +125,8 @@ Each lifecycle script creates a timestamped text log or transcript.
 
 The standard course log folder is:
 
-- **Windows:** `%USERPROFILE%\it140\logs\`
-- **CVD, macOS, and Linux:** `~/it140/logs/`
+* **Windows:** `%USERPROFILE%\it140\logs\`
+* **CVD, macOS, and Linux:** `~/it140/logs/`
 
 A log records information such as the script version, platform, actions performed, and where a failure occurred.
 
@@ -143,10 +143,10 @@ Review logs before posting them publicly and remove private information if neces
 
 The automation package contains controlled files such as:
 
-- Platform scripts
-- The course manifest
-- The manifest schema
-- Development and engineering artifacts
+* Platform scripts
+* The course manifest
+* The manifest schema
+* Development and engineering artifacts
 
 Students normally should not edit these files.
 
