@@ -1,38 +1,46 @@
-# Academic Support
+# Course Support
+
+You are not alone in IT-140. Live support and self-help resources are available to help you understand course concepts, complete assignments and projects, use course tools, solve problems, and build the skills you need to succeed. Some resources are available 24/7, so you can get help when you need it.
+
+Use the sections below to choose the type of support that best fits what you need and when you need it.
 
 <!-- omit from toc -->
 ## Table of Contents
 
 <!-- no toc -->
-* [Live Help: ASC Sessions](#live-help-asc-sessions)
-  * [IT Office Hours](#it-office-hours)
-  * [IT-140: Intro to Python Workshop](#it-140-intro-to-python-workshop)
-  * [24/7 Drop-In Tutoring](#247-drop-in-tutoring)
+* [Live Help](#live-help)
+  * [Office Hours](#office-hours)
+  * [Workshops](#workshops)
+  * [Tutoring](#tutoring)
   * [Academic Coaching](#academic-coaching)
   * [Written Feedback](#written-feedback)
   * [Peer Groups](#peer-groups)
-* [Self-Help Resources](#self-help-resources)
+  * [Technical Support](#technical-support)
+* [Community Help](#community-help)
+  * [General Questions](#general-questions)
+  * [GitHub Discussions](#github-discussions)
+* [Self Help](#self-help)
   * [Course Wiki Pages](#course-wiki-pages)
   * [Academic Resource Center](#academic-resource-center)
   * [Shapiro Library](#shapiro-library)
 
-## Live Help: ASC Sessions
+## Live Help
 
-Help with your schoolwork, including IT-140 coursework, is available 24/7 from the university **Academic Support Center** (ASC). Watch this [short video](https://youtu.be/dzjV7yBXfUo?utm_source=github&utm_campaign=gc-stem/it140) or read this [guide](https://snhuacademicresourcecenter.screenstepslive.com/a/1818817-how-to-access-the-academic-support-center) to learn about ASC services and how to navigate the Academic Support website.
+Help with IT-140 coursework is available 24/7 from the university **Academic Support Center** (ASC). Watch this [short video](https://youtu.be/dzjV7yBXfUo?utm_source=github&utm_campaign=gc-stem/it140) or read this [guide](https://snhuacademicresourcecenter.screenstepslive.com/a/1818817-how-to-access-the-academic-support-center) to learn about ASC services and how to navigate the Academic Support website.
 
 The following ASC services may be especially helpful in IT-140:
 
-### IT Office Hours
+### Office Hours
 
 *IT Office Hours* are best for asking questions about IT-140 coursework, assignments, projects, or course tools. Office hours are hosted by SNHU **Learning Support Specialists** (LSS), who are familiar with IT-140 and can access course content in D2L Brightspace, zyBooks, and Codio. See the [Office Hours Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups#office-hours) for days and times. Session recordings are available if you attend live or book a session in advance but are unable to attend. See [How to Book ASC Sessions & Retrieve Recordings](https://snhuacademicresourcecenter.screenstepslive.com/a/1819190-how-to-book-asc-sessions-retrieve-recordings) to learn how to book a session and access its recording.
 
-### IT-140: Intro to Python Workshop
+### Workshops
 
 The *IT-140: Intro to Python* is best for reviewing IT-140 topics and practicing course concepts, with time available for questions. [Workshops](https://snhuacademicresourcecenter.screenstepslive.com/a/1886263-what-is-the-service-written-feedback) are hosted by SNHU **Learning Support Specialists** (LSS), who are familiar with IT-140 and can access course content in D2L Brightspace, zyBooks, and Codio. See the [Workshops Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups#workshops) for days and times. Session recordings are available if you attend live or book a session in advance but are unable to attend. See [How to Book ASC Sessions & Retrieve Recordings](https://snhuacademicresourcecenter.screenstepslive.com/a/1819190-how-to-book-asc-sessions-retrieve-recordings) to learn how to book a session and access its recording.
 
-### 24/7 Drop-In Tutoring
+### Tutoring
 
-[Drop-in tutoring](https://snhuacademicresourcecenter.screenstepslive.com/a/1886265-what-is-24-7-drop-in-tutoring) is best for general Python and programming questions when you need help right away. Tutors work for Tutor.com, not SNHU directly. They know Python and programming but may not know IT-140 specifics or its assignments. Tutors cannot access course content in D2L Brightspace, zyBooks, or Codio. The help you receive may therefore depend on how much information you provide. For IT-140, select:
+[24/7 Drop-in Tutoring](https://snhuacademicresourcecenter.screenstepslive.com/a/1886265-what-is-24-7-drop-in-tutoring) is best for general Python and programming questions when you need help right away. Tutors work for Tutor.com, not SNHU directly. They know Python and programming but may not know IT-140 specifics or its assignments. Tutors cannot access course content in D2L Brightspace, zyBooks, or Codio. The help you receive may therefore depend on how much information you provide. For IT-140, select:
 
 * **Topic**: Computer Science and Programming
 * **Subject**: Programming: Python
@@ -49,9 +57,57 @@ The *IT-140: Intro to Python* is best for reviewing IT-140 topics and practicing
 
 ### Peer Groups
 
-Peer groups are best for connecting with other students, sharing academic experiences, and building confidence and effective learning habits. Peer Groups are led by Academic Coaches. There is currently no IT-140 or programming peer group. See the [Peer Group Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups#peer-groups) for currently available groups in other subject areas.
+Academic Support peer groups are best for connecting with other students, sharing academic experiences, and building confidence and effective learning habits. Peer Groups are led by Academic Coaches. There is currently no IT-140 or programming peer group. See the [Peer Group Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups#peer-groups) for currently available groups in other subject areas.
 
-## Self-Help Resources
+### Technical Support
+
+The IT Service Desk is best for technical problems with university systems, software, or course technology that you cannot resolve using the course instructions or self-help resources. Use the IT Service Desk link in your D2L Brightspace course to request assistance.
+
+When contacting the Service Desk, provide enough information to help the support agent understand and reproduce the problem. Include:
+
+* **Course**: IT-140
+* **Activity**: The lab, assignment, project, or other activity you are working on
+* **Problem**: A clear description of what happened, including any error messages
+* **Repository URL**: Include the GitHub repository URL if the problem involves a course repository
+* **CVD log files**: Include the relevant Codio Virtual Desktop log files if the problem involves the CVD
+
+The more specific information you provide, the easier it will be for the support agent to identify the problem and help you resolve it.
+
+## Community Help
+
+Community help gives you a place to ask questions, learn from questions other students have asked, and report problems or suggestions. Choose the option that best matches your question so it reaches the right audience.
+
+### General Questions
+
+The General Questions discussion in your D2L Brightspace course is the best place for questions that your instructor needs to answer or that may depend on your instructor's course policies or preferences. It is also the best place for questions about course content that is not hosted in GitHub.
+
+Use General Questions for topics such as:
+
+* D2L Brightspace, zyBooks, or SENSE
+* Assignment submission or grading questions
+* Late work, extensions, or due dates
+* Instructor preferences or expectations
+* Questions that apply specifically to your section of IT-140
+
+Check the existing General Questions posts before creating a new one. Another student may have already asked the same question.
+
+### GitHub Discussions
+
+GitHub Discussions are best for questions about course GitHub repositories, repository instructions, the course IDE, the Codio Virtual Desktop, and other technical processes that are shared across IT-140 sections.
+
+Before posting a new question, search or browse the repository's Discussions to see whether your question has already been answered. If not, start a new discussion and provide enough information for others to understand what you are trying to do and where you are having difficulty.
+
+Questions about grading, late work, due dates, instructor preferences, or other matters that depend on your instructor should be posted in General Questions instead.
+
+### GitHub Issues
+
+GitHub Issues are best for reporting a problem with a course repository or its instructions, or suggesting an improvement. Before creating a new issue, review the existing issues to see whether the problem or suggestion has already been reported.
+
+If you create a new issue, clearly describe what you found, where you found it, and what you expected instead. Issues help the course team identify problems and improve course resources for current and future students.
+
+Do not include grades, personal information, or other private information in GitHub Discussions or Issues.
+
+## Self Help
 
 ### Course Wiki Pages
 
@@ -82,5 +138,3 @@ The [Academic Resource Center](https://snhuacademicresourcecenter.screenstepsliv
 The Shapiro Library provides research resources to help you find reliable information for your coursework. The IT-140 Library Guide can help you locate resources related to the course, conduct research, evaluate information, and properly cite sources when an assignment or project requires outside information.
 
 * [IT-140](https://libguides.snhu.edu/c.php?g=708165&p=9774924) page.
-
-<!-- If you are interested, [Request a Coding with Confidence Peer Group](mailto:academicsupport@snhu.edu?subject=Request%20for%20a%20Coding%20with%20Confidence%20Peer%20Group&body=Hello%2C%0A%0AI%20am%20an%20IT-140%20student%20and%20would%20be%20interested%20in%20a%20Coding%20with%20Confidence%20Peer%20Group%20for%20students%20learning%20programming.%20A%20group%20focused%20on%20connecting%20with%20other%20programming%20students%2C%20building%20confidence%2C%20sharing%20learning%20strategies%2C%20and%20working%20through%20the%20challenges%20of%20learning%20to%20code%20would%20be%20helpful.%0A%0APlease%20consider%20offering%20a%20group%20like%20this%20in%20the%20future.%0A%0AThank%20you%2C%0A%5BYour%20Name%5D). -->
