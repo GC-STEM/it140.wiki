@@ -1,6 +1,6 @@
 # Course Support
 
-You are not alone in IT-140. Live support and self-help resources are available to help you understand course concepts, complete assignments and projects, use course tools, solve problems, and build the skills you need to succeed. Some resources are available 24/7, so you can get help when you need it.
+You are not alone in IT-140. Live support, community help, and self-help resources are available to help you understand course concepts, complete assignments and projects, use course tools, solve problems, and build the skills you need to succeed. Some resources are available 24/7, so you can get help when you need it.
 
 Use the sections below to choose the type of support that best fits what you need and when you need it.
 
@@ -39,25 +39,33 @@ These services are the best places to start when you need help with IT-140 cours
 
 #### Office Hours
 
-**IT Basics Office Hours** are best for asking questions about IT-140 coursework, assignments, projects, or course tools. Office hours are hosted by SNHU **Learning Support Specialists** (LSS), who are familiar with IT-140 and can access course content in D2L Brightspace, zyBooks, and Codio. See the [Office Hours Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups.iframe#:~:text=IT%20Basics%20Office%20Hours) for days and times. If the schedule opens at the top of the page, scroll down to find **IT Basics Office Hours**.
+**IT Basics Office Hours** are best for asking questions about IT-140 coursework, assignments, projects, or course tools. Office Hours are hosted by SNHU **Learning Support Specialists** (LSS), who are familiar with IT-140 and can access course content in D2L Brightspace, zyBooks, and Codio.
 
-Session recordings are available if you attend live or book a session in advance but are unable to attend. See [How to Book ASC Sessions & Retrieve Recordings](https://snhuacademicresourcecenter.screenstepslive.com/a/1819190-how-to-book-asc-sessions-retrieve-recordings) to learn how to book a session and access its recording.
+See the [Office Hours Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups.iframe#:~:text=IT%20Basics%20Office%20Hours) for days and times. If the schedule opens at the top of the page, scroll down to find **IT Basics Office Hours**.
+
+You can also [book a session and retrieve session recordings](https://snhuacademicresourcecenter.screenstepslive.com/a/1819190-how-to-book-asc-sessions-retrieve-recordings).
 
 > [!TIP]
 > Attend Office Hours live when you have a specific question. Office Hours are student-driven, so the topics covered depend on the questions asked by students who attend. If no students attend, there may be no recording. You may book a session without attending to access any recording that is created, but it may not cover the question you need answered.
 
 #### Workshops
 
-The **IT-140: Intro to Python** workshop is best for reviewing IT-140 topics and practicing course concepts, with time available for questions. [Workshops](https://snhuacademicresourcecenter.screenstepslive.com/a/1886263-what-is-the-service-written-feedback) are hosted by SNHU **Learning Support Specialists** (LSS), who are familiar with IT-140 and can access course content in D2L Brightspace, zyBooks, and Codio. See the [Workshop Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups.iframe#:~:text=IT%20140%20%2D%20Intro%20to%20Python%20Workshop) for days and times. If the schedule opens at the top of the page, scroll down to find **IT 140 - Intro to Python Workshop**.
+The **IT-140: Intro to Python Workshop** is best for reviewing IT-140 topics and practicing course concepts, with time available for questions. Workshops are hosted by SNHU **Learning Support Specialists** (LSS), who are familiar with IT-140 and can access course content in D2L Brightspace, zyBooks, and Codio.
 
-Session recordings are available if you attend live or book a session in advance but are unable to attend. See [How to Book ASC Sessions & Retrieve Recordings](https://snhuacademicresourcecenter.screenstepslive.com/a/1819190-how-to-book-asc-sessions-retrieve-recordings) to learn how to book a session and access its recording.
+See the [Workshop Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups.iframe#:~:text=IT%20140%20%2D%20Intro%20to%20Python%20Workshop) for days and times. If the schedule opens at the top of the page, scroll down to find **IT 140 - Intro to Python Workshop**.
+
+You can also [book a session and retrieve session recordings](https://snhuacademicresourcecenter.screenstepslive.com/a/1819190-how-to-book-asc-sessions-retrieve-recordings).
 
 > [!TIP]
-> Book the first **IT-140: Intro to Python** workshop session each week (Weeks 1–8). Even if you do not attend, you will be able to retrieve the recording and watch it on demand.
+> Book the first **IT-140: Intro to Python** workshop session each week (Weeks 1–8). The IT-140 workshops offered during the same week cover the same planned material. Even if you cannot attend the session you booked, you will be able to retrieve the recording and watch the presentation on demand.
 
 #### Tutoring
 
-[24/7 Drop-in Tutoring](https://snhuacademicresourcecenter.screenstepslive.com/a/1886265-what-is-24-7-drop-in-tutoring) is best for general Python and programming questions when you need help right away. Tutors work for Tutor.com, not SNHU directly. They know Python and programming but may not know IT-140 specifics or its assignments. Tutors cannot access course content in D2L Brightspace, zyBooks, or Codio. The help you receive may therefore depend on how much information you provide. For IT-140, select:
+[24/7 Drop-in Tutoring](https://snhuacademicresourcecenter.screenstepslive.com/a/1886265-what-is-24-7-drop-in-tutoring) is best for general Python and programming questions when you need help right away.
+
+Tutors work for Tutor.com, not SNHU directly. They know Python and programming but may not know IT-140 specifics or its assignments. Tutors cannot access course content in D2L Brightspace, zyBooks, or Codio. The help you receive may therefore depend on how much information you provide.
+
+For IT-140, select:
 
 * **Topic**: Computer Science and Programming
 * **Subject**: Programming: Python
@@ -84,15 +92,21 @@ These services can help you build academic skills that are useful in IT-140 and 
 
 #### Academic Coaching
 
-[Academic coaching](https://snhuacademicresourcecenter.screenstepslive.com/a/1886269-what-is-academic-coaching) is best for developing general academic skills such as reading comprehension, organization, time management, critical thinking, and problem solving. These skills support programming by helping you understand requirements, break problems into smaller steps, stay organized, and work through challenges systematically. Academic Coaches do NOT provide help with specific course topics or assignments.
+[Academic coaching](https://snhuacademicresourcecenter.screenstepslive.com/a/1886269-what-is-academic-coaching) is best for developing general academic skills such as reading comprehension, organization, time management, critical thinking, and problem solving. These skills support programming by helping you understand requirements, break problems into smaller steps, stay organized, and work through challenges systematically.
+
+Academic Coaches do **not** provide help with specific course topics or assignments.
 
 #### Written Feedback
 
-[Written feedback](https://snhuacademicresourcecenter.screenstepslive.com/a/1886263-what-is-the-service-written-feedback) is best for getting feedback on the clarity, organization, and effectiveness of your writing. In IT-140, this service may be useful for discussion posts, the IDE Features reflection in Module Two, and Project One Theme. Strong writing skills also support programming by helping you explain technical ideas, document your work, communicate design decisions, and write clear comments and instructions.
+[Written feedback](https://snhuacademicresourcecenter.screenstepslive.com/a/1886263-what-is-the-service-written-feedback) is best for getting feedback on the clarity, organization, and effectiveness of your writing.
+
+In IT-140, this service may be useful for discussion posts, the IDE Features reflection in Module Two, and Project One Theme. Strong writing skills also support programming by helping you explain technical ideas, document your work, communicate design decisions, and write clear comments and instructions.
 
 #### Peer Groups
 
-Academic Support peer groups are best for connecting with other students, sharing academic experiences, and building confidence and effective learning habits. Peer Groups are led by Academic Coaches. There is currently no IT-140 or programming peer group. See the [Peer Group Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups#peer-groups) for currently available groups in other subject areas.
+Academic Support peer groups are best for connecting with other students, sharing academic experiences, and building confidence and effective learning habits. Peer Groups are led by Academic Coaches.
+
+There is currently no IT-140 or programming peer group. See the [Peer Group Schedule](https://snhuacademicresourcecenter.screenstepslive.com/a/1834032-group-sessions-schedule-workshops-office-hours-and-peer-groups#peer-groups) for currently available groups in other subject areas.
 
 ## Community Help
 
@@ -147,7 +161,7 @@ Always start with the course or activity instructions in its `README.md` file. T
 
 The [Academic Resource Center](https://snhuacademicresourcecenter.screenstepslive.com/) (ARC) provides tutorials, videos, and other self-help resources for course concepts, academic skills, and university technology. For IT-140, these resources can help you review Python and programming concepts, learn how to use Brightspace and other student technology, and find the academic support service that best fits your needs.
 
-* [Python](https://snhuacademicresourcecenter.screenstepslive.com/m/138398/c/436367) page.
+* [Python](https://snhuacademicresourcecenter.screenstepslive.com/m/138398/c/436367)
 * [Online Student Essentials](https://snhuacademicresourcecenter.screenstepslive.com/m/138356)
   * [Student Technology Resources](https://snhuacademicresourcecenter.screenstepslive.com/m/138356/c/453048)
   * [Brightspace & ePortfolio](https://snhuacademicresourcecenter.screenstepslive.com/m/138356/c/436407)
@@ -158,4 +172,4 @@ The [Academic Resource Center](https://snhuacademicresourcecenter.screenstepsliv
 
 The Shapiro Library provides research resources to help you find reliable information for your coursework. The IT-140 Library Guide can help you locate resources related to the course, conduct research, evaluate information, and properly cite sources when an assignment or project requires outside information.
 
-* [IT-140](https://libguides.snhu.edu/c.php?g=708165&p=9774924) page.
+* [IT-140 Library Guide](https://libguides.snhu.edu/c.php?g=708165&p=9774924)
