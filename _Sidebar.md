@@ -24,4 +24,4 @@
 
 ### General Help and Support
 
-* [[Academic Support]]
+* [[Course Support]]
