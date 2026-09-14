@@ -32,7 +32,7 @@ The *IT-140: Intro to Python* is best for reviewing IT-140 topics and practicing
 
 ### 24/7 Drop-In Tutoring
 
-[24/7 Drop-In Tutoring](https://snhuacademicresourcecenter.screenstepslive.com/a/1886265-what-is-24-7-drop-in-tutoring) is best for general Python and programming questions when you need help right away. Tutors work for Tutor.com, not SNHU directly. They know Python and programming but may not know IT-140 specifics or its assignments. Tutors cannot access course content in D2L Brightspace, zyBooks, or Codio. The help you receive may therefore depend on how much information you provide. For IT-140, select:
+[Drop-in tutoring](https://snhuacademicresourcecenter.screenstepslive.com/a/1886265-what-is-24-7-drop-in-tutoring) is best for general Python and programming questions when you need help right away. Tutors work for Tutor.com, not SNHU directly. They know Python and programming but may not know IT-140 specifics or its assignments. Tutors cannot access course content in D2L Brightspace, zyBooks, or Codio. The help you receive may therefore depend on how much information you provide. For IT-140, select:
 
 * **Topic**: Computer Science and Programming
 * **Subject**: Programming: Python
@@ -41,11 +41,11 @@ The *IT-140: Intro to Python* is best for reviewing IT-140 topics and practicing
 
 ### Academic Coaching
 
-[Academic Coaching](https://snhuacademicresourcecenter.screenstepslive.com/a/1886269-what-is-academic-coaching)** is best for developing general academic skills such as reading comprehension, organization, time management, critical thinking, and problem solving. These skills support programming by helping you understand requirements, break problems into smaller steps, stay organized, and work through challenges systematically. Academic Coaches do NOT provide help with specific course topics or assignments.
+[Academic coaching](https://snhuacademicresourcecenter.screenstepslive.com/a/1886269-what-is-academic-coaching) is best for developing general academic skills such as reading comprehension, organization, time management, critical thinking, and problem solving. These skills support programming by helping you understand requirements, break problems into smaller steps, stay organized, and work through challenges systematically. Academic Coaches do NOT provide help with specific course topics or assignments.
 
 ### Written Feedback
 
-[Written Feedback](https://snhuacademicresourcecenter.screenstepslive.com/a/1886263-what-is-the-service-written-feedback) is best for getting feedback on the clarity, organization, and effectiveness of your writing. In IT-140, this service may be useful for discussion posts, the IDE Features reflection in Module Two, and Project One Theme. Strong writing skills also support programming by helping you explain technical ideas, document your work, communicate design decisions, and write clear comments and instructions.
+[Written feedback](https://snhuacademicresourcecenter.screenstepslive.com/a/1886263-what-is-the-service-written-feedback) is best for getting feedback on the clarity, organization, and effectiveness of your writing. In IT-140, this service may be useful for discussion posts, the IDE Features reflection in Module Two, and Project One Theme. Strong writing skills also support programming by helping you explain technical ideas, document your work, communicate design decisions, and write clear comments and instructions.
 
 ### Peer Groups
 
