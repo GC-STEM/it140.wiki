@@ -1,6 +1,6 @@
 # IT 140 Main Course Wiki
 
-Welcome to the **IT 140 - Introduction to Scripting** main course wiki.
+Welcome to the **IT 140 - *Introduction to Scripting*** main course wiki.
 
 The [`GC-STEM/it140`](https://github.com/GC-STEM/it140) repository is the central technical hub for the IT 140 course environment. It connects the course automation, development status, and GitHub repositories used for course activities.
 
